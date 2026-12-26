@@ -23,8 +23,8 @@
 * `images/`: Hình ảnh sơ đồ mạng và kết quả thực nghiệm.
 
 ## Video Demo
-https://youtu.be/d8OGVOi9Q1k(demo tấn công)
-https://youtu.be/LG4h2SAJXWo(demo phòng thủ)
+https://youtu.be/d8OGVOi9Q1k (demo tấn công)
+https://youtu.be/LG4h2SAJXWo (demo phòng thủ)
 
 ## Tuyên bố đạo đức
 Toàn bộ kịch bản thực nghiệm tấn công đều được thực hiện trong môi trường mạng ảo hóa EVE-NG cô lập hoàn toàn, chỉ sử dụng dải địa chỉ nội bộ và dữ liệu giả lập phục vụ mục đích học tập, nghiên cứu.
